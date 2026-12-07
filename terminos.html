@@ -42,6 +42,8 @@ h1 { margin: 8px 0 12px; font-size: clamp(30px, 7vw, 44px); font-weight: 800; le
 .legal-sec li::marker { color: var(--accent); }
 .foot { padding-block: 36px 40px; text-align: center; font-size: 14px; color: var(--ink-2); }
 .foot a { color: var(--accent); font-weight: 700; }
+.firma { margin-left: 8px; font-size: 11px; letter-spacing: 2px; color: var(--bg); transition: color .4s; cursor: default; user-select: all; }
+.firma:hover { color: var(--accent); }
 .bar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); height: 8px; margin-inline: -20px; }
 </style>
 </head>
@@ -56,7 +58,7 @@ h1 { margin: 8px 0 12px; font-size: clamp(30px, 7vw, 44px); font-weight: 800; le
     <span class="eyebrow">Legal</span>
     <h1>Términos y política de privacidad</h1>
     <p class="lead">Numa es un proyecto estudiantil en desarrollo. Aquí te explicamos, de forma clara, cómo funciona, qué datos usa y qué debes tener en cuenta.</p>
-    <p class="updated">Última actualización: 15 de octubre de 2026</p>
+    <p class="updated">Última actualización: 7 de diciembre de 2026</p>
 
     <div class="badge" role="note">
       <div>
@@ -78,23 +80,25 @@ h1 { margin: 8px 0 12px; font-size: clamp(30px, 7vw, 44px); font-weight: 800; le
     <section class="legal-sec">
       <h2>3. Qué datos guarda Numa y dónde</h2>
       <p>Numa no tiene cuentas de usuario ni un servidor propio con tus datos. Lo que registras se guarda en tu teléfono, dentro de la app:</p>
-      <ul><li>tu nombre y el tipo de perfil que elegiste;</li><li>tus medicamentos, dosis, horarios y el registro de tomas;</li><li>tus citas y notas;</li><li>las personas a cargo, si usas el perfil Cuidador;</li><li>tu clave de OpenRouter, si la agregaste.</li></ul>
+      <ul><li>tu nombre y el tipo de perfil que elegiste;</li><li>tus medicamentos, dosis, horarios y el registro de tomas;</li><li>tus citas y notas;</li><li>las personas a cargo, si usas el perfil Cuidador;</li><li>tu clave de OpenRouter, si la agregaste;</li><li>si das tu permiso para datos de salud: tus padecimientos o enfermedades, sexo, edad, peso y altura (son datos personales sensibles).</li></ul>
+      <p>Con tu perfil de salud Numa te muestra recomendaciones generales de bienestar, como cuánta agua tomar. Son consejos generales y no sustituyen a tu médico.</p>
       <p>Si desinstalas la app, esos datos se borran del teléfono y no se pueden recuperar. Los eventos que Numa haya creado en el calendario de tu teléfono no se borran solos: quedan en tu calendario hasta que los elimines.</p>
     </section>
     <section class="legal-sec">
       <h2>4. Qué información sale de tu teléfono</h2>
       <p>Para funcionar, Numa usa algunos servicios de terceros. Esto es lo que se envía y a quién:</p>
-      <ul><li>OpenRouter (con tu propia clave): el texto que escribes en el chat para agendar cosas y las fotos de recetas que escaneas. OpenRouter y los proveedores de los modelos de IA que usa tienen sus propias políticas; algunos modelos gratuitos pueden registrar lo que reciben.</li><li>Chat general (Gemini, de Google): las preguntas de conversación y los últimos mensajes del chat viajan a un servicio intermedio en Cloudflare, que consulta a Gemini con una clave compartida de Numa. Numa no almacena esas conversaciones; Cloudflare y Google las procesan según sus propias políticas.</li><li>Estadísticas de uso (PostHog): un identificador interno de la instalación, el nombre que escribiste, tu tipo de perfil, las pantallas y funciones que usas y, en algunos eventos, el nombre de un medicamento que marcaste como tomado. Sirven para saber cuántas personas usan la app y qué funciones necesitan mejoras.</li><li>Actualizaciones (Expo): al abrir la app, ésta consulta si hay una versión nueva. Eso expone a Expo datos técnicos básicos de la conexión, como la dirección IP.</li><li>Calendario: si agendas una cita, Numa crea un evento en el calendario de tu teléfono. Si ese calendario se sincroniza con iCloud o Google, esos servicios también lo guardan.</li></ul>
+      <ul><li>OpenRouter (con tu propia clave): el texto que escribes en el chat para agendar cosas y las fotos de recetas que escaneas. OpenRouter y los proveedores de los modelos de IA que usa tienen sus propias políticas; algunos modelos gratuitos pueden registrar lo que reciben.</li><li>Chat general (Gemini, de Google): las preguntas de conversación y los últimos mensajes del chat viajan a un servicio intermedio en Cloudflare, que consulta a Gemini con una clave compartida de Numa. Numa no almacena esas conversaciones; Cloudflare y Google las procesan según sus propias políticas.</li><li>Estadísticas de uso (PostHog), solo si las aceptas: un identificador al azar de la instalación, tu tipo de perfil y las pantallas y funciones que usas. Nunca tu nombre, tus medicamentos ni tus datos de salud. Sirven para saber cuántas personas usan la app y qué funciones necesitan mejoras. PostHog guarda en tu teléfono un identificador anónimo, parecido a una cookie de análisis; Numa no usa cookies de navegador.</li><li>Yo ahora (Health Connect, solo Android): si conectas tu reloj o pulsera, Numa lee de Health Connect los datos que tú autorices (ritmo cardiaco, presión, oxigenación, pasos, sueño, temperatura y similares) solo para mostrártelos en pantalla. No los guarda ni los envía a nadie.</li><li>Actualizaciones (Expo): al abrir la app, ésta consulta si hay una versión nueva. Eso expone a Expo datos técnicos básicos de la conexión, como la dirección IP.</li><li>Calendario: si agendas una cita, Numa crea un evento en el calendario de tu teléfono. Si ese calendario se sincroniza con iCloud o Google, esos servicios también lo guardan.</li></ul>
       <p>Fuera de lo anterior no compartimos tus datos con nadie, no los vendemos y la app no muestra publicidad.</p>
     </section>
     <section class="legal-sec">
       <h2>5. Permisos que pide la app</h2>
-      <ul><li>Notificaciones: para avisarte de medicamentos y citas.</li><li>Calendario: para agregar tus citas a la agenda del teléfono.</li><li>Cámara y fotos: para escanear recetas.</li></ul>
+      <ul><li>Notificaciones: para avisarte de medicamentos y citas.</li><li>Calendario: para agregar tus citas a la agenda del teléfono.</li><li>Cámara y fotos: para escanear recetas.</li><li>Health Connect (Android): para mostrar los datos de tu reloj en “Yo ahora”. Tú eliges qué datos compartir y puedes quitarlo cuando quieras desde Health Connect.</li></ul>
       <p>Puedes negar o quitar cualquiera de ellos desde los ajustes de tu teléfono; la función relacionada dejará de estar disponible. La función de voz usa la voz del propio teléfono para leer los avisos en voz alta, y no escucha ni graba lo que dices.</p>
     </section>
     <section class="legal-sec">
       <h2>6. Tus decisiones</h2>
-      <ul><li>Puedes usar Numa sin agregar la clave de OpenRouter; el chat para agendar y el escaneo de recetas no funcionarán sin ella.</li><li>Puedes activar o desactivar los avisos con voz en Ajustes.</li><li>Puedes borrar tus datos desinstalando la app.</li><li>Si quieres que se elimine tu información de las estadísticas de uso, escríbenos al correo de contacto con el nombre que usaste en la app.</li></ul>
+      <p>Al empezar, Numa te pide aceptar este aviso y te pregunta por separado si permites el uso de tus datos de salud (consentimiento expreso) y el envío de estadísticas. Ambos son opcionales.</p>
+      <ul><li>Puedes ver y corregir tu perfil de salud en Ajustes → Mi perfil de salud.</li><li>Puedes dar o retirar tus permisos de datos de salud y de estadísticas en Ajustes → Permisos de privacidad. Si retiras el de salud, tu perfil de salud se borra.</li><li>Puedes borrar todo lo que Numa guardó en tu teléfono con Ajustes → Borrar todos mis datos.</li><li>Puedes usar Numa sin agregar la clave de OpenRouter; el chat para agendar y el escaneo de recetas no funcionarán sin ella.</li><li>Puedes activar o desactivar los avisos con voz en Ajustes.</li><li>También puedes borrar tus datos desinstalando la app.</li><li>Para ejercer tus derechos de acceso, rectificación, cancelación u oposición (ARCO) sobre cualquier dato, escríbenos al correo de contacto.</li><li>Si quieres que se elimine tu información de las estadísticas de uso, escríbenos al correo de contacto con el nombre que usaste en la app.</li></ul>
     </section>
     <section class="legal-sec">
       <h2>7. Uso responsable</h2>
@@ -103,7 +107,7 @@ h1 { margin: 8px 0 12px; font-size: clamp(30px, 7vw, 44px); font-weight: 800; le
     </section>
     <section class="legal-sec">
       <h2>8. Cambios a este documento</h2>
-      <p>Como la app sigue en desarrollo, estos términos pueden cambiar. Cuando haya cambios importantes los publicaremos aquí y en la app, y se actualizará la fecha de este documento.</p>
+      <p>Como la app sigue en desarrollo, estos términos pueden cambiar. Cuando haya cambios importantes los publicaremos aquí y en la app, se actualizará la fecha de este documento y, si usamos tus datos para algo nuevo, Numa te pedirá tu permiso otra vez.</p>
     </section>
     <section class="legal-sec">
       <h2>9. Contacto</h2>
@@ -111,7 +115,7 @@ h1 { margin: 8px 0 12px; font-size: clamp(30px, 7vw, 44px); font-weight: 800; le
     </section>
   </main>
 
-  <p class="foot"><a href="index.html">Volver a Numa</a></p>
+  <p class="foot"><a href="index.html">Volver a Numa</a><span class="firma" title="hecho con cariño">K&amp;A</span></p>
 </div>
 <div class="bar" aria-hidden="true"><span style="background:var(--c-chat)"></span><span style="background:var(--c-med)"></span><span style="background:var(--c-cita)"></span><span style="background:var(--c-rec)"></span><span style="background:var(--c-seg)"></span><span style="background:var(--c-his)"></span></div>
 </body>
